@@ -57,7 +57,7 @@ brand-sprint-kit/
     brandbook-template.md           ← Шаблон брендбука
     brand-foundation-template.md    ← Шаблон бренд-фундамента
   checklists/
-    brand-audit-checklist.md        ← 30 пунктов аудита
+    brand-audit-checklist.md        ← 40 пунктов аудита
     deliverables-checklist.md       ← Что сдаётся клиенту
     quality-checklist.md            ← Технические требования
   agent/
